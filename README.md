@@ -61,7 +61,7 @@ marks the session cookie `Secure`, sends HSTS, and turns API docs off.
 > `SITE_URL`, `API_URL` and `CONTACT_EMAIL` are compiled into the frontend, so changing them
 > means rebuilding (`up -d --build`).
 
-### Before you go live
+###  Before  you  go  live
 
 - [ ] **Set up SMTP.** Without it, password-reset and verification emails are not sent. With it,
       email verification is enforced automatically before users can upload (`REQUIRE_EMAIL_VERIFICATION=auto`).
